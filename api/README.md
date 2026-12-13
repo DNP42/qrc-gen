@@ -30,7 +30,7 @@ Generate a single QR code.
 | margin   | int    | no       | 4          | Quiet zone modules (0–100)                 |
 | fg       | string | no       | #000000    | Foreground color (hex)                     |
 | bg       | string | no       | #FFFFFF    | Background color (hex)                     |
-| logo     | string | no       | —          | Image URL to embed centered. Auto-bumps ecc to H. |
+| logo     | string | no       | —          | Image URL to embed centered (http/https only). Auto-bumps ecc to H. |
 
 ```bash
 curl -o qr.png "http://localhost:8080/qr?data=https://example.com&format=png&size=512&fg=%23000000&bg=%23FFFFFF"

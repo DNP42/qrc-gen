@@ -72,7 +72,7 @@ api/
     qr_generator.py      segno QR + Pillow logo compositing + SSRF-safe logo fetch
 ```
 
-`README.md` and `DIRECTORY-SUMMARY.md` are the public-facing descriptions; keep them in sync when features change.
+`README.md` is the public-facing description; keep it in sync when features change.
 
 ## Architecture rules
 
@@ -141,28 +141,7 @@ npm run lint && npm run build
 
 ## API reference
 
-### `GET /health` → `{"status":"ok"}`
-
-### `GET /qr`
-
-| Param  | Type   | Required | Default  | Limits                           |
-|--------|--------|----------|----------|----------------------------------|
-| data   | string | yes      | —        | 1–4096 chars                     |
-| format | string | no       | png      | png, svg                         |
-| size   | int    | no       | 400      | 80–4096                          |
-| ecc    | string | no       | M        | L, M, Q, H                       |
-| margin | int    | no       | 4        | 0–100                            |
-| fg     | string | no       | #000000  | hex color                        |
-| bg     | string | no       | #FFFFFF  | hex color                        |
-| logo   | string | no       | —        | http/https URL, auto-bumps ecc→H |
-
-### `POST /batch`
-
-```json
-{ "items": [{"id":"a","data":"..."}], "format":"png", "size":400, "ecc":"M", "fg":"#000", "bg":"#FFF", "logo":"https://..." }
-```
-
-→ ZIP of `{id}.png|svg` files. Max 200 items.
+See `api/README.md` (endpoints, params, limits, examples).
 
 ## Post-v1 ideas (not started; ask before picking one up)
 
