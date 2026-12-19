@@ -65,6 +65,9 @@ export default async function RootLayout({
       lang={lang}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <script defer src="/xmas/xmas.js" />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
