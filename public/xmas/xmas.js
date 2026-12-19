@@ -27,7 +27,7 @@
     '.dnp-xmas-snow{position:fixed;top:0;left:0;width:100%;height:100%;overflow:hidden;pointer-events:none;z-index:900;contain:strict}' +
     '.dnp-xmas-flake{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.55;will-change:transform;animation:dnp-xmas-fall linear infinite}' +
     '@keyframes dnp-xmas-fall{from{transform:translate3d(0,-12px,0)}to{transform:translate3d(var(--dx,20px),calc(100vh + 24px),0)}}' +
-    '.dnp-xmas-off .dnp-xmas-snow{display:none}' +
+    '.dnp-xmas-off .dnp-xmas-snow,.dnp-xmas-off .dnp-xmas-garland{display:none}' +
     '.dnp-xmas-garland{position:absolute;top:0;left:0;right:0;height:6px;pointer-events:none;z-index:899;' +
     'background:radial-gradient(circle at 12px 3px,#d63a3a 0 2.5px,transparent 3px) 0 0/48px 6px repeat-x,' +
     'radial-gradient(circle at 24px 3px,#f5c542 0 2.5px,transparent 3px) 0 0/48px 6px repeat-x,' +
