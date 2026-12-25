@@ -181,6 +181,8 @@ export function Generator() {
             <Card title={t.cards.export}>
               <DownloadBar previewRef={previewRef} defaultName={filename} config={config} caption={caption} />
             </Card>
+
+            <AffiliateBlock compact />
           </div>
         </div>
       </main>

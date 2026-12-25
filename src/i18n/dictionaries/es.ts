@@ -296,6 +296,8 @@ export const es: Dictionary = {
     heading: 'Llévalo al mundo real',
     blurb: 'Material para imprimir y exponer códigos QR.',
     disclosure: 'Como asociados de Amazon, ganamos con las compras que cumplen los requisitos.',
+    sponsored: 'Anuncio',
+    cta: 'Compra ahora en Amazon.com',
   },
   moreFrom: {
     heading: 'Más de DoNotPanic',
