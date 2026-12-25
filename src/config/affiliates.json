@@ -1,5 +1,7 @@
 [
-  { "name": "QR sticker paper", "url": "#amazon-sticker-paper", "image": "", "note": "Printable sticker sheets for QR codes.", "enabled": false },
-  { "name": "Label printer", "url": "#amazon-label-printer", "image": "", "note": "Thermal label printer for QR labels.", "enabled": false },
-  { "name": "NFC / QR table stand", "url": "#amazon-table-stand", "image": "", "note": "Acrylic stand to show a QR code on a table.", "enabled": false }
+  { "name": "QR sticker paper", "url": "https://www.amazon.com/dp/B07Q61L831?tag=dnp0c-20", "image": "", "note": "Full-sheet sticker paper for laser and inkjet printers.", "enabled": true },
+  { "name": "Label printer", "url": "https://www.amazon.com/dp/B0FGQ8TVWF?tag=dnp0c-20", "image": "", "note": "Bluetooth thermal label printer for QR labels.", "enabled": true },
+  { "name": "Sticker printer", "url": "https://www.amazon.com/dp/B0BQBJM424?tag=dnp0c-20", "image": "", "note": "Small portable sticker printer for phone or PC.", "enabled": true },
+  { "name": "Thermal label rolls", "url": "https://www.amazon.com/dp/B0DD7QLYMG?tag=dnp0c-20", "image": "", "note": "4x6 labels for most thermal printers.", "enabled": true },
+  { "name": "NFC / QR table stand", "url": "https://www.amazon.com/dp/B0FX99K3R5?tag=dnp0c-20", "image": "", "note": "Acrylic table stand to show a QR code.", "enabled": true }
 ]

@@ -315,6 +315,12 @@ export const sl: Dictionary = {
     png: 'Prenesi PNG',
     svg: 'Prenesi SVG',
     captionError: 'Datoteke z napisom ni bilo mogoče izdelati. Poskusi znova.',
+    printButton: 'Natisni',
+    printLayout: 'Postavitev tiska',
+    printSingle: 'Ena koda',
+    printSheet: 'List nalepk',
+    printSize: 'Velikost kode (mm)',
+    printCopies: 'Število kopij',
     defaultNames: {
       url: 'qr-koda',
       wifi: 'wifi-qr',
