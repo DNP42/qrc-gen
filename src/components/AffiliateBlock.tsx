@@ -13,18 +13,23 @@ interface AffiliateItem {
  * Data-driven product slots. Edit src/config/affiliates.json; nothing renders
  * (and no disclosure shows) until at least one item has enabled: true.
  */
-export function AffiliateBlock() {
+export function AffiliateBlock({ compact = false }: { compact?: boolean }) {
   const t = useDict();
-  const live = (items as AffiliateItem[]).filter((i) => i.enabled && i.url);
+  const enabled = (items as AffiliateItem[]).filter((i) => i.enabled && i.url);
+  // The compact slot sits beside the tool, so it shows only the first 2 products.
+  const live = compact ? enabled.slice(0, 2) : enabled;
 
   if (live.length === 0) return null;
 
   return (
-    <aside className="max-w-6xl w-full mx-auto px-6 pb-2">
+    <aside className={compact ? 'w-full' : 'max-w-6xl w-full mx-auto px-6 pb-2'}>
       <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 font-mono text-xs text-[var(--muted)]">
-        <h3 className="uppercase tracking-[0.2em] mb-1">{t.affiliates.heading}</h3>
+        <h3 className="uppercase tracking-[0.2em] mb-1">
+          <span className="mr-2 rounded border border-[var(--control-border)] px-1.5 py-0.5">{t.affiliates.sponsored}</span>
+          {t.affiliates.heading}
+        </h3>
         <p className="mb-4">{t.affiliates.blurb}</p>
-        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <ul className={compact ? 'grid grid-cols-1 gap-3' : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3'}>
           {live.map((item) => (
             <li key={item.url}>
               <a
@@ -39,6 +44,7 @@ export function AffiliateBlock() {
                 <span>
                   <span className="block text-[var(--foreground)]">{item.name}</span>
                   <span className="block">{item.note}</span>
+                  <span className="block text-[var(--hawk)] underline">{t.affiliates.cta}</span>
                 </span>
               </a>
             </li>

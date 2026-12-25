@@ -300,6 +300,8 @@ export const sl: Dictionary = {
     heading: 'Natisni svojo QR kodo',
     blurb: 'Oprema za tisk in prikaz QR kod.',
     disclosure: 'Kot Amazonov partner zaslužimo pri kvalificiranih nakupih.',
+    sponsored: 'Oglas',
+    cta: 'Kupi zdaj na Amazon.com',
   },
   moreFrom: {
     heading: 'Več od DoNotPanic',

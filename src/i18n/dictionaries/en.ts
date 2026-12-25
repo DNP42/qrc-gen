@@ -307,6 +307,8 @@ export const en = {
     heading: 'Take it offline',
     blurb: 'Gear for printing and displaying QR codes.',
     disclosure: 'As an Amazon Associate we earn from qualifying purchases.',
+    sponsored: 'Ad',
+    cta: 'Shop now at Amazon.com',
   },
   moreFrom: {
     heading: 'More from DoNotPanic',
