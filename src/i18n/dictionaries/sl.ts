@@ -300,6 +300,11 @@ export const sl: Dictionary = {
     heading: 'Natisni svojo QR kodo',
     blurb: 'Oprema za tisk in prikaz QR kod.',
     disclosure: 'Kot Amazonov partner zaslužimo pri kvalificiranih nakupih.',
+    items: {
+      stickerPaper: { name: 'Papir za QR nalepke', note: 'Mat samolepilne pole za tiskanje, format US Letter.' },
+      labelPrinter: { name: 'Tiskalnik nalepk', note: 'Termični tiskalnik Rollo 4×6. USB, samo z računalnikom.' },
+      tableStand: { name: 'Stojalo za QR na mizi', note: 'Dve akrilni stojali 4×6 palcev za natisnjeno kodo.' },
+    },
   },
   moreFrom: {
     heading: 'Več od DoNotPanic',

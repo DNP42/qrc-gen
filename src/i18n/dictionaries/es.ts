@@ -296,6 +296,11 @@ export const es: Dictionary = {
     heading: 'Llévalo al mundo real',
     blurb: 'Material para imprimir y exponer códigos QR.',
     disclosure: 'Como asociados de Amazon, ganamos con las compras que cumplen los requisitos.',
+    items: {
+      stickerPaper: { name: 'Papel adhesivo para QR', note: 'Hojas adhesivas mate imprimibles, tamaño carta US.' },
+      labelPrinter: { name: 'Impresora de etiquetas', note: 'Impresora térmica Rollo 4×6. USB, solo con ordenador.' },
+      tableStand: { name: 'Expositor QR de mesa', note: 'Dos expositores acrílicos de 4×6 pulgadas para un código impreso.' },
+    },
   },
   moreFrom: {
     heading: 'Más de DoNotPanic',
