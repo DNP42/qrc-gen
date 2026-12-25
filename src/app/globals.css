@@ -132,6 +132,14 @@ input[type="checkbox"]:focus-visible {
   user-select: none;
 }
 .btn:active { transform: translateY(1px); }
+
+/* Print: only the #print-root portal (see DownloadBar) is shown, on white. */
+#print-root { display: none; }
+@media print {
+  body { background: #fff !important; }
+  body > *:not(#print-root) { display: none !important; }
+  #print-root { display: block !important; }
+}
 .btn-primary {
   background: var(--hawk);
   color: #000;

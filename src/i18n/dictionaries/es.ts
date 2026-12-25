@@ -311,6 +311,12 @@ export const es: Dictionary = {
     png: 'Descargar PNG',
     svg: 'Descargar SVG',
     captionError: 'No se pudo crear el archivo con leyenda. Inténtalo de nuevo.',
+    printButton: 'Imprimir',
+    printLayout: 'Diseño de impresión',
+    printSingle: 'Un código',
+    printSheet: 'Hoja de pegatinas',
+    printSize: 'Tamaño del código (mm)',
+    printCopies: 'Copias',
     // ASCII only: the download sanitizer replaces anything else with '-'.
     defaultNames: {
       url: 'codigo-qr',

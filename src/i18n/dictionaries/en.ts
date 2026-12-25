@@ -322,6 +322,12 @@ export const en = {
     png: 'Download PNG',
     svg: 'Download SVG',
     captionError: 'Could not build the captioned file. Try again.',
+    printButton: 'Print',
+    printLayout: 'Print layout',
+    printSingle: 'Single code',
+    printSheet: 'Sticker sheet',
+    printSize: 'Code size (mm)',
+    printCopies: 'Copies',
     // ASCII only: the download sanitizer replaces anything else with '-'.
     defaultNames: {
       url: 'qrcode',
