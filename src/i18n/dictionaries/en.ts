@@ -307,6 +307,11 @@ export const en = {
     heading: 'Take it offline',
     blurb: 'Gear for printing and displaying QR codes.',
     disclosure: 'As an Amazon Associate we earn from qualifying purchases.',
+    items: {
+      stickerPaper: { name: 'QR sticker paper', note: 'Matte printable sticker sheets, US Letter.' },
+      labelPrinter: { name: 'Label printer', note: 'Rollo 4×6 thermal printer. USB, computer only.' },
+      tableStand: { name: 'QR table stand', note: 'Two 4×6 in acrylic stands for a printed code.' },
+    },
   },
   moreFrom: {
     heading: 'More from DoNotPanic',
