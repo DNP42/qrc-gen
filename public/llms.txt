@@ -5,11 +5,13 @@
 ## Pages
 - [English](https://qr.donotpanic.space/en): generator UI in English
 - [Slovenščina](https://qr.donotpanic.space/sl): generator UI in Slovenian
+- [Print kit](https://qr.donotpanic.space/en/print): print files for stickers, cards, T-shirts, hoodies, bags and caps, with print rules checked
 
 ## Features
 - Content types: URL or text, Wi-Fi network, vCard contact
 - Styles: colors, dot shapes, corner styles, quiet-zone padding, logo or text overlay
 - Downloads: PNG and SVG
+- Print kit downloads: CMYK PDF with bleed and optional cut line (paper), PNG and SVG at real size (paper and clothing)
 
 ## Source
 - [GitHub: DNP42/qrc-gen](https://github.com/DNP42/qrc-gen)

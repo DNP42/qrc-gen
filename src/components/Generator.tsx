@@ -9,11 +9,11 @@ import { LogoPanel } from '@/components/LogoPanel';
 import { TextBlockPanel } from '@/components/TextBlockPanel';
 import { CaptionedPreview } from '@/components/CaptionedPreview';
 import { DownloadBar } from '@/components/DownloadBar';
-import { LanguageSwitch } from '@/components/LanguageSwitch';
 import { AffiliateBlock } from '@/components/AffiliateBlock';
 import { MoreFrom } from '@/components/MoreFrom';
 import { SavedCodes } from '@/components/SavedCodes';
 import { SiteFooter } from '@/components/SiteFooter';
+import { SiteHeader } from '@/components/SiteHeader';
 import type { QRPreviewHandle } from '@/components/QRPreview';
 import { useDict } from '@/i18n/I18nProvider';
 import { interpolate } from '@/i18n/format';
@@ -60,29 +60,7 @@ export function Generator() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="border-b border-[var(--border)]">
-        <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
-          <div>
-            <h1 className="font-mono text-lg text-[var(--hawk)] hawk-glow scanline">
-              qrc-gen
-            </h1>
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)] mt-1">
-              {t.header.tagline}
-            </p>
-          </div>
-          <div className="flex items-center gap-5">
-            <LanguageSwitch />
-            <a
-              href="https://github.com/hrco/qrc-gen"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-mono text-xs text-[var(--muted)] hover:text-[var(--hawk)] transition-colors"
-            >
-              {t.header.github}
-            </a>
-          </div>
-        </div>
-      </header>
+      <SiteHeader current="qr" />
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-6 py-10">
         <div className="mb-10">
