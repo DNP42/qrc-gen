@@ -56,6 +56,12 @@ vercel              # preview deploy
 vercel --prod       # production
 ```
 
+## Print kit
+
+`/en/print` makes files for stickers, table cards, business cards, T-shirts, hoodies, tote bags and caps. Each rule (letter height, distance to the cut, contrast, QR square size) is checked before you can save. Paper gets a CMYK PDF with bleed and an optional `CutContour` line, a 600 dpi PNG and an SVG. Clothing gets a transparent 300 dpi PNG and an SVG at real size, and no PDF: white must be printed on fabric, and in CMYK white means no ink. Rules, sizes and colours are data in `src/lib/print/templates.ts`.
+
+Letters are outlines from [Nunito](https://github.com/googlefonts/nunito) (SIL Open Font License 1.1).
+
 ## Project shape
 
 ```
@@ -63,12 +69,15 @@ src/
   app/
     [lang]/layout.tsx → fonts, per-language metadata, <html lang>
     [lang]/page.tsx   → loads the EN or SL dictionary
+    [lang]/print/     → the Print tab
     global-not-found.tsx → 404 page (EN + SL)
     fonts.ts          → Geist fonts shared by the layout and the 404 page
     globals.css       → Tailwind + design tokens
   components/
     Generator.tsx     → the single page (state + composition)
+    SiteHeader.tsx    → wordmark, languages, QR code | Print tabs
     LanguageSwitch.tsx → EN | SL links
+    print/            → Print tab: settings, preview, print rules, files
     ContentTabs.tsx   → URL / Wi-Fi / vCard inputs
     StylePanel.tsx    → colors, dot styles, padding, overlay controls
     QRPreview.tsx     → mounts qr-code-styling, redraws on config change
@@ -78,6 +87,7 @@ src/
   lib/
     qr.ts             → QRConfig + buildOptions() + textToImage()
     formatters.ts     → encodeUrl / encodeWifi / encodeVCard
+    print/            → print kit in mm: templates → build → output / mockup
 ```
 
 ## License

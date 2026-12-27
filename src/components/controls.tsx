@@ -30,6 +30,7 @@ export function Pills<T extends string>({
         <button
           key={opt}
           type="button"
+          aria-pressed={value === opt}
           onClick={() => onChange(opt)}
           className={`px-3 py-1.5 min-h-10 rounded-md font-mono text-xs uppercase tracking-wider border transition ${
             value === opt

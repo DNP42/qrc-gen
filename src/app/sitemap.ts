@@ -7,6 +7,7 @@ export const dynamic = "force-static";
 
 const PAGES = [
   { path: "", priority: 1 },
+  { path: "/print", priority: 0.8 },
   { path: "/privacy", priority: 0.3 },
   { path: "/imprint", priority: 0.3 },
   { path: "/terms", priority: 0.3 },

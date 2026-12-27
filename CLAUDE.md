@@ -43,13 +43,16 @@ src/
       layout.tsx         root layout: fonts, <html lang>, per-language metadata + hreflang,
                          builds /en and /sl only (dynamicParams = false)
       page.tsx           loads the dictionary, wraps Generator in I18nProvider
+      print/page.tsx     the Print tab: own URL, metadata and hreflang
     global-not-found.tsx 404 for unknown URLs: its own <html>, EN and SL blocks side by side
                          (needs `experimental.globalNotFound` in next.config.ts)
     fonts.ts             Geist / Geist Mono, shared by the [lang] layout and the 404 page
     globals.css          Tailwind v4 CSS-first config + neon accent tokens
   components/
     Generator.tsx        the single page body; owns the QRConfig state
+    SiteHeader.tsx       wordmark, language links, QR code | Print tabs
     LanguageSwitch.tsx   EN | SL links in the header
+    print/               Print tab: PrintKit owns the PrintSettings state; RuleList, PrintFiles, ReuseDesign
     ContentTabs.tsx      URL/Text, Wi-Fi, vCard inputs
     StylePanel.tsx       colors, presets, dot/corner styles, overlay toggle
     QRPreview.tsx        mounts qr-code-styling, redraws on config change
@@ -64,6 +67,9 @@ src/
   lib/
     qr.ts                QRConfig type + buildOptions() → qr-code-styling Options
     formatters.ts        encodeURL / encodeWifi / encodeVCard → the encoded string
+    print/               print kit, pure and in mm: templates (rules, products, colours as data) →
+                         build (shapes + rule checks) → output (SVG, PNG, CMYK PDF) and mockup (preview)
+                         glyphs.json holds Nunito outlines (OFL), so no print file needs a font
 api/
   Dockerfile, docker-compose.yml, requirements.txt, README.md
   app/
