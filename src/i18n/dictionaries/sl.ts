@@ -306,6 +306,21 @@ export const sl: Dictionary = {
       tableStand: { name: 'Stojalo za QR na mizi', note: 'Dve akrilni stojali 4×6 palcev za natisnjeno kodo.' },
     },
   },
+  top: {
+    title: 'Top 7 pripomočkov za QR kode',
+    intro: 'Papir, tiskalniki in stojala, da tvoja koda zaživi v resničnem svetu. Izbrali smo med izdelki na Amazon.com; sami jih nismo preizkusili.',
+    cta: 'Poglej na Amazonu',
+    more: 'Vseh 7 izbranih →',
+    items: {
+      stickerPaper: { name: 'Papir za QR nalepke', note: 'Mat bele pole, format US Letter, za laserski ali brizgalni tiskalnik.' },
+      vinylPaper: { name: 'Vodoodporen vinilni papir', note: 'Mat vinilne nalepke za brizgalnik, za kode, ki se zmočijo.' },
+      labelPrinter: { name: 'Tiskalnik nalepk', note: 'Termični tiskalnik Rollo 4×6. USB, samo z računalnikom.' },
+      thermalLabels: { name: 'Termične nalepke', note: 'Zvitek MUNBYN 4×6, 500 nalepk, za termične tiskalnike.' },
+      miniPrinter: { name: 'Žepni tiskalnik nalepk', note: 'NIIMBOT B1 za majhne nalepke na poti.' },
+      tableStand: { name: 'Stojalo za QR na mizi', note: 'Dve akrilni stojali 4×6 palcev za natisnjeno kodo.' },
+      foldingStand: { name: 'Zložljivo stojalo', note: 'Akrilno QR stojalo, ki se za dogodke zloži na plosko.' },
+    },
+  },
   moreFrom: {
     heading: 'Več od DoNotPanic',
     links: {

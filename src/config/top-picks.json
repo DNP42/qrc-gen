@@ -1,0 +1,9 @@
+[
+  { "id": "stickerPaper", "url": "https://www.amazon.com/dp/B07T1HRYL5?tag=dnp0c-20", "image": "/affiliates/sticker-paper.svg" },
+  { "id": "vinylPaper", "url": "https://www.amazon.com/dp/B082ZDZ894?tag=dnp0c-20", "image": "/affiliates/vinyl-paper.svg" },
+  { "id": "labelPrinter", "url": "https://www.amazon.com/dp/B01MA3EYC5?tag=dnp0c-20", "image": "/affiliates/thermal-printer.svg" },
+  { "id": "thermalLabels", "url": "https://www.amazon.com/dp/B0DD7QLYMG?tag=dnp0c-20", "image": "/affiliates/label-roll.svg" },
+  { "id": "miniPrinter", "url": "https://www.amazon.com/dp/B0BQBJM424?tag=dnp0c-20", "image": "/affiliates/mini-printer.svg" },
+  { "id": "tableStand", "url": "https://www.amazon.com/dp/B0CN3BW6B3?tag=dnp0c-20", "image": "/affiliates/table-stand.svg" },
+  { "id": "foldingStand", "url": "https://www.amazon.com/dp/B0D44DQ8F5?tag=dnp0c-20", "image": "/affiliates/folding-stand.svg" }
+]

@@ -1,6 +1,7 @@
+import Link from 'next/link';
 import items from '@/config/affiliates.json';
 import type { Dictionary } from '@/i18n/dictionaries/en';
-import { useDict } from '@/i18n/I18nProvider';
+import { useDict, useLocale } from '@/i18n/I18nProvider';
 
 interface AffiliateItem {
   id: keyof Dictionary['affiliates']['items'];
@@ -15,6 +16,7 @@ interface AffiliateItem {
  */
 export function AffiliateBlock() {
   const t = useDict();
+  const locale = useLocale();
   const live = (items as AffiliateItem[]).filter((i) => i.enabled && i.url);
 
   if (live.length === 0) return null;
@@ -44,7 +46,10 @@ export function AffiliateBlock() {
             </li>
           ))}
         </ul>
-        <p className="mt-4">{t.affiliates.disclosure}</p>
+        <Link href={`/${locale}/top`} className="mt-4 inline-block text-[var(--hawk)] underline">
+          {t.top.more}
+        </Link>
+        <p className="mt-2">{t.affiliates.disclosure}</p>
       </div>
     </aside>
   );

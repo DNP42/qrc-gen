@@ -1,5 +1,5 @@
 [
-  { "id": "stickerPaper", "url": "https://www.amazon.com/dp/B07T1HRYL5?tag=dnp0c-20", "image": "", "enabled": true },
-  { "id": "labelPrinter", "url": "https://www.amazon.com/dp/B01MA3EYC5?tag=dnp0c-20", "image": "", "enabled": true },
-  { "id": "tableStand", "url": "https://www.amazon.com/dp/B0CN3BW6B3?tag=dnp0c-20", "image": "", "enabled": true }
+  { "id": "stickerPaper", "url": "https://www.amazon.com/dp/B07T1HRYL5?tag=dnp0c-20", "image": "/affiliates/sticker-paper.svg", "enabled": true },
+  { "id": "labelPrinter", "url": "https://www.amazon.com/dp/B01MA3EYC5?tag=dnp0c-20", "image": "/affiliates/thermal-printer.svg", "enabled": true },
+  { "id": "tableStand", "url": "https://www.amazon.com/dp/B0CN3BW6B3?tag=dnp0c-20", "image": "/affiliates/table-stand.svg", "enabled": true }
 ]

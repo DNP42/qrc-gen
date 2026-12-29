@@ -26,6 +26,8 @@ PNG and SVG export, all client-side.
 4. Set `enabled` to `true`. Items with `enabled: false` never render.
 5. The "As an Amazon Associate we earn from qualifying purchases." line shows only when at least one item is enabled.
 
+The ranked list at `/<lang>/top` is in `src/config/top-picks.json`, with names and notes under `top.items.<id>` in each dictionary. Thumbnails in `public/affiliates/` are our own drawings: do not copy or hotlink Amazon product images.
+
 ## Stack
 
 - Next.js 16 (App Router, Turbopack, fully static build)
