@@ -1,11 +1,12 @@
+import Link from 'next/link';
 import items from '@/config/affiliates.json';
-import { useDict } from '@/i18n/I18nProvider';
+import type { Dictionary } from '@/i18n/dictionaries/en';
+import { useDict, useLocale } from '@/i18n/I18nProvider';
 
 interface AffiliateItem {
-  name: string;
+  id: keyof Dictionary['affiliates']['items'];
   url: string;
   image: string;
-  note: string;
   enabled: boolean;
 }
 
@@ -15,6 +16,7 @@ interface AffiliateItem {
  */
 export function AffiliateBlock() {
   const t = useDict();
+  const locale = useLocale();
   const live = (items as AffiliateItem[]).filter((i) => i.enabled && i.url);
 
   if (live.length === 0) return null;
@@ -30,21 +32,24 @@ export function AffiliateBlock() {
               <a
                 href={item.url}
                 target="_blank"
-                rel="sponsored noopener noreferrer"
+                rel="sponsored noopener"
                 className="flex items-center gap-3 rounded-lg border border-[var(--border)] p-3 min-h-8 hover:border-[var(--hawk)] transition-colors"
               >
                 {item.image && (
                   <img src={item.image} alt="" className="w-12 h-12 object-contain rounded bg-white" />
                 )}
                 <span>
-                  <span className="block text-[var(--foreground)]">{item.name}</span>
-                  <span className="block">{item.note}</span>
+                  <span className="block text-[var(--foreground)]">{t.affiliates.items[item.id].name}</span>
+                  <span className="block">{t.affiliates.items[item.id].note}</span>
                 </span>
               </a>
             </li>
           ))}
         </ul>
-        <p className="mt-4">{t.affiliates.disclosure}</p>
+        <Link href={`/${locale}/top`} className="mt-4 inline-block text-[var(--hawk)] underline">
+          {t.top.more}
+        </Link>
+        <p className="mt-2">{t.affiliates.disclosure}</p>
       </div>
     </aside>
   );

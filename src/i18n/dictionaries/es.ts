@@ -296,6 +296,26 @@ export const es: Dictionary = {
     heading: 'Llévalo al mundo real',
     blurb: 'Material para imprimir y exponer códigos QR.',
     disclosure: 'Como asociados de Amazon, ganamos con las compras que cumplen los requisitos.',
+    items: {
+      stickerPaper: { name: 'Papel adhesivo para QR', note: 'Hojas adhesivas mate imprimibles, tamaño carta US.' },
+      labelPrinter: { name: 'Impresora de etiquetas', note: 'Impresora térmica Rollo 4×6. USB, solo con ordenador.' },
+      tableStand: { name: 'Expositor QR de mesa', note: 'Dos expositores acrílicos de 4×6 pulgadas para un código impreso.' },
+    },
+  },
+  top: {
+    title: 'Top 7 de material para códigos QR',
+    intro: 'Papel, impresoras y expositores para sacar tu código al mundo real. Elegidos entre anuncios de Amazon.com; no los hemos probado.',
+    cta: 'Ver en Amazon',
+    more: 'Ver las 7 opciones →',
+    items: {
+      stickerPaper: { name: 'Papel adhesivo para QR', note: 'Hojas blancas mate, tamaño carta US, para láser o inyección.' },
+      vinylPaper: { name: 'Vinilo resistente al agua', note: 'Vinilo adhesivo mate para inyección, para códigos que se mojan.' },
+      labelPrinter: { name: 'Impresora de etiquetas', note: 'Impresora térmica Rollo 4×6. USB, solo con ordenador.' },
+      thermalLabels: { name: 'Etiquetas térmicas', note: 'Rollo MUNBYN 4×6, 500 etiquetas, para impresoras térmicas.' },
+      miniPrinter: { name: 'Etiquetadora de bolsillo', note: 'NIIMBOT B1 para etiquetas pequeñas fuera de casa.' },
+      tableStand: { name: 'Expositor QR de mesa', note: 'Dos expositores acrílicos de 4×6 pulgadas para un código impreso.' },
+      foldingStand: { name: 'Expositor plegable', note: 'Expositor QR acrílico que se pliega plano para eventos.' },
+    },
   },
   moreFrom: {
     heading: 'Más de DoNotPanic',

@@ -20,11 +20,13 @@ PNG and SVG export, all client-side.
 
 ## Amazon affiliate slots
 
-1. Open `src/config/affiliates.json`. Each item has `name`, `url`, `image`, `note`, `enabled`.
-2. Use plain product links: `https://www.amazon.com/dp/<ASIN>?tag=dnp0c-20`.
+1. Open `src/config/affiliates.json`. Each item has `id`, `url`, `image`, `enabled`. Its name and note live under `affiliates.items.<id>` in every dictionary in `src/i18n/dictionaries/`.
+2. Set `url` to the product link with your Associates tag: `https://www.amazon.com/dp/<ASIN>?tag=<store-id>`. Use plain links only, no Amazon scripts or iframes.
 3. Set `image` to a path under `public/` (for example `/affiliates/stand.jpg`), or leave it empty.
 4. Set `enabled` to `true`. Items with `enabled: false` never render.
 5. The "As an Amazon Associate we earn from qualifying purchases." line shows only when at least one item is enabled.
+
+The ranked list at `/<lang>/top` is in `src/config/top-picks.json`, with names and notes under `top.items.<id>` in each dictionary. Thumbnails in `public/affiliates/` are our own drawings: do not copy or hotlink Amazon product images.
 
 ## Stack
 

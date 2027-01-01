@@ -307,6 +307,26 @@ export const en = {
     heading: 'Take it offline',
     blurb: 'Gear for printing and displaying QR codes.',
     disclosure: 'As an Amazon Associate we earn from qualifying purchases.',
+    items: {
+      stickerPaper: { name: 'QR sticker paper', note: 'Matte printable sticker sheets, US Letter.' },
+      labelPrinter: { name: 'Label printer', note: 'Rollo 4×6 thermal printer. USB, computer only.' },
+      tableStand: { name: 'QR table stand', note: 'Two 4×6 in acrylic stands for a printed code.' },
+    },
+  },
+  top: {
+    title: 'Top 7 gear for QR codes',
+    intro: 'Paper, printers and stands for putting your code into the real world. We picked from Amazon.com listings; we have not tested them ourselves.',
+    cta: 'View on Amazon',
+    more: 'See all 7 picks →',
+    items: {
+      stickerPaper: { name: 'QR sticker paper', note: 'Matte white sheets, US Letter, for laser or inkjet.' },
+      vinylPaper: { name: 'Waterproof vinyl paper', note: 'Matte vinyl stickers for inkjet, for codes that get wet.' },
+      labelPrinter: { name: 'Label printer', note: 'Rollo 4×6 thermal printer. USB, computer only.' },
+      thermalLabels: { name: 'Thermal labels', note: 'MUNBYN 4×6 roll, 500 labels, for thermal printers.' },
+      miniPrinter: { name: 'Pocket label maker', note: 'NIIMBOT B1 for small labels on the go.' },
+      tableStand: { name: 'QR table stand', note: 'Two 4×6 in acrylic stands for a printed code.' },
+      foldingStand: { name: 'Folding sign holder', note: 'Acrylic QR stand that folds flat for events.' },
+    },
   },
   moreFrom: {
     heading: 'More from DoNotPanic',
